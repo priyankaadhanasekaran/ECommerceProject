@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DemoBlaze Suite">
+    <test name="DemoBlaze Tests">
+        <classes>
+            <class name="tests.ecom.LoginTests"/>
+            <class name="tests.ecom.SignupTests"/>
+            <class name="tests.ecom.CartTests"/>
+            <class name="tests.ecom.OrderTests"/>
+            <class name="tests.ecom.NavigationTests"/>
+            <class name="tests.ecom.UITests"/>
+            <class name="tests.ecom.ResponsiveTests"/>
+        </classes>
+    </test>
+</suite>
